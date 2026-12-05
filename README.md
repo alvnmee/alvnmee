@@ -25,6 +25,9 @@
 <a href="https://github.com/alvnmee/SKEPTIMAIL"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=alvnmee&i=2&r=SKEPTIMAIL&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=alvnmee&i=2&r=SKEPTIMAIL&mode=dark&v=2026-11-11" width="49%" alt="SKEPTIMAIL: Skeptimail is a cybersecurity awareness platform featuring phishing simulations, interactive education, gamification, and progress tracking" /></picture></a>
 
 <picture>
+
+
+  
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=alvnmee&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/studio-log?username=alvnmee&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
