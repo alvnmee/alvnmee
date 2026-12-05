@@ -3,6 +3,10 @@
   <img src="https://www.gitskins.com/api/section/pixel-room?username=alvnmee&mode=dark&v=2026-11-11" width="100%" alt="Alvin Kurniawan's pixel studio" />
 </picture></a>
 
+<sub>The window shows the weather in Jakarta Barat, Palmerah, Kemanggisan right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
+
+<a href="https://github.com/alvnmee">GitHub</a>
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=alvnmee&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/studio-about?username=alvnmee&mode=dark&v=2026-11-11" width="100%" alt="About Alvin Kurniawan: Frontend or full-stack engineer" />
